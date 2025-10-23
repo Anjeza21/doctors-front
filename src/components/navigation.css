@@ -1,0 +1,22 @@
+nav{
+    background-color: rgb(4, 81, 4);
+    padding: 40px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    padding: 0;
+    margin: 0;
+}
+li{
+    display: inline;
+}
+a{
+    color: bisque;
+    text-decoration: none;
+    font-size: 18px;
+}
+a:hover{
+    color:#f0a500;
+}
